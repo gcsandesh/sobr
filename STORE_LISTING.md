@@ -47,9 +47,9 @@ Data safety answers below change in the same PR.
 
 **Category:** Health & Fitness
 **Tags:** Habit tracker, Health, Self-improvement
-**Contact email:** contact@<domain> (once the domain exists)
-**Website:** https://sobr-alpha.vercel.app (later https://<domain>)
-**Privacy policy URL:** https://sobr-alpha.vercel.app/privacy (later https://<domain>/privacy)
+**Contact email:** gcsandesh01@gmail.com
+**Website:** https://sobr.gcsandesh.com.np
+**Privacy policy URL:** https://sobr.gcsandesh.com.np/privacy
 
 ### Graphics (ready: `store/play/`)
 - App icon: `icon-512.png`
@@ -63,7 +63,7 @@ Data safety answers below change in the same PR.
 | Form | Answer |
 | --- | --- |
 | Privacy policy | URL above |
-| App access | **Some features are restricted.** Give reviewers a test account (email + password) with sample data. Create it before submitting, e.g. `review@<domain>`. |
+| App access | **Some features are restricted.** Give reviewers a test account (email + password) with sample data. Create it before submitting, e.g. a spare Gmail. |
 | Ads | No ads |
 | Content rating | Questionnaire: references to alcohol = **yes** (the app tracks drinking; it doesn't promote it). No violence, no user-to-user communication, no gambling. The rating follows from the answers; the target audience stays 18+ either way. |
 | Target audience | **18 and over** only |
@@ -72,7 +72,7 @@ Data safety answers below change in the same PR.
 | Government app | No |
 | Financial features | None |
 | Data safety | Below |
-| Account deletion | URL: https://sobr-alpha.vercel.app/delete-account (later https://<domain>/delete-account). In-app path: Settings → Your account → Delete account. |
+| Account deletion | URL: https://sobr.gcsandesh.com.np/delete-account. In-app path: Settings → Your account → Delete account. |
 
 ## Data safety form
 
