@@ -8,11 +8,12 @@
 export const LEGAL_UPDATED = '30 October 2026';
 export const LEGAL_CONTACT_URL = 'https://github.com/gcsandesh/sobr/issues';
 /**
- * Support address for privacy and deletion requests (e.g. contact@<domain>).
- * null until the domain exists; the public deletion page then falls back to
- * LEGAL_CONTACT_URL. Google Play expects an email here before launch.
+ * Support address for privacy and deletion requests. Public: shown on the
+ * website's privacy and deletion pages and the Play listing. The owner's Gmail
+ * for now; swap for a domain address (e.g. hello@gcsandesh.com.np) later.
+ * null falls back to LEGAL_CONTACT_URL.
  */
-export const LEGAL_CONTACT_EMAIL: string | null = null;
+export const LEGAL_CONTACT_EMAIL: string | null = 'gcsandesh01@gmail.com';
 
 export type LegalSection = { heading: string; body: string[] };
 
