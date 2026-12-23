@@ -64,8 +64,9 @@ jobs:
           java-version: '17'
       - uses: gradle/actions/setup-gradle@v4
 
+      # NODE_ENV=production skips devDependencies (vitest), so tests are not run
+      # here; they already run on every push to main (android-apk.yml checks job).
       - run: pnpm install --frozen-lockfile
-      - run: pnpm --filter @sobr/core test
 
       - name: Generate native Android project
         working-directory: apps/mobile

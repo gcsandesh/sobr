@@ -11,7 +11,7 @@ it does, and how to check it worked. Keep this current; it's the list you run ev
 | --- | --- | --- |
 | **Android APK (sideload)** | `.github/workflows/android-apk.yml` on every push to `main` / `claude/**` touching the app, or *Run workflow* by hand | GitHub **Releases** (tag `android-v<version>-<run>`) + a workflow artifact |
 | Android Play Store | `.github/workflows/android-aab.yml` (*Run workflow*), or EAS | Workflow artifact (`.aab`) → Play Console |
-| Website (marketing + legal) | Vercel, from `vercel.json` on push to `main` | `https://<project>.vercel.app` |
+| Website (marketing + legal) | Vercel, from `vercel.json` on push to `main` | `https://sobr-alpha.vercel.app` |
 | iOS (compile check) | `.github/workflows/ios-build.yml` on app changes: unsigned Release build for the Simulator | Workflow artifact (`sobr.app`) |
 | iOS (App Store) | `eas build -p ios` (paid Apple Developer account, $99/yr) | TestFlight → App Store |
 | Web | `pnpm --filter @sobr/mobile export:web` → static `dist/` | Any static host (Vercel/Netlify/Cloudflare Pages) |
@@ -179,7 +179,7 @@ nothing needs typing into the dashboard.
 
 - [ ] One-time: vercel.com → **Add New → Project** → import `gcsandesh/sobr`. Leave Root
       Directory as the repo root; the framework preset becomes "Other" from `vercel.json`.
-      Deploy. The site is then at `https://<project>.vercel.app`.
+      Deploy. The site is then at `https://sobr-alpha.vercel.app`.
 - [ ] Node version: Project → Settings → **Node.js Version 22.x or newer** (the build
       imports a `.ts` file and fails with a clear message on older Node).
 - Every push to `main` touching `site/`, `legal.ts`, the brand assets or `vercel.json`
