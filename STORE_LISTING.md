@@ -48,8 +48,8 @@ Data safety answers below change in the same PR.
 **Category:** Health & Fitness
 **Tags:** Habit tracker, Health, Self-improvement
 **Contact email:** contact@<domain> (once the domain exists)
-**Website:** https://<project>.vercel.app (later https://<domain>)
-**Privacy policy URL:** https://<project>.vercel.app/privacy (later https://<domain>/privacy)
+**Website:** https://sobr-alpha.vercel.app (later https://<domain>)
+**Privacy policy URL:** https://sobr-alpha.vercel.app/privacy (later https://<domain>/privacy)
 
 ### Graphics (ready: `store/play/`)
 - App icon: `icon-512.png`
@@ -72,7 +72,7 @@ Data safety answers below change in the same PR.
 | Government app | No |
 | Financial features | None |
 | Data safety | Below |
-| Account deletion | URL: https://<project>.vercel.app/delete-account (later https://<domain>/delete-account). In-app path: Settings → Your account → Delete account. |
+| Account deletion | URL: https://sobr-alpha.vercel.app/delete-account (later https://<domain>/delete-account). In-app path: Settings → Your account → Delete account. |
 
 ## Data safety form
 
