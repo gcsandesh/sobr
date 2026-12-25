@@ -25,7 +25,7 @@ This file is the "where are we right now"; **HANDOVER.md** is the deep project c
 ## Play launch status (2026-12-23)
 
 Done:
-- Supabase migrations 0000 to 0008 applied; purge cron scheduled.
+- Supabase migrations 0000 to 0008 applied; purge cron scheduled. 0009 (trigger fix for "permission denied for schema app" in onboarding) written 2026-12-25, owner to run it.
 - Play developer account bought ($25, personal). **ID verification pending**: when the
   owner says "verified", continue at "Create app" below.
 - Upload keystore made on the owner's Mac (alias `upload`, backed up) and the 4
