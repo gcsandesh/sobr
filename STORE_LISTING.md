@@ -95,7 +95,7 @@ Processed ephemerally: no. Data is stored in the user's account until they delet
 
 ## Before the first upload
 1. Run the **Android AAB (Play Store)** workflow (DEPLOY.md §5) and download the `.aab`.
-2. Create the app in Play Console with package `com.sobr.app`. It can't change later.
+2. Create the app in Play Console with package `app.trysobr`. It can't change later.
 3. Enrol in **Play App Signing** (default) and upload the `.aab` to **Closed testing**.
 4. Add the 12 testers' Gmail addresses; keep the test running 14 days.
 5. Apply for production access with the forms above complete.
